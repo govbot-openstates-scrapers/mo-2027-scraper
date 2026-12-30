@@ -1,0 +1,14 @@
+{
+  "2026-12-30": {
+    "warning_count": 769,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "07:20:50 WARNING openstates: Found missing Witness Form link for bill HB 31",
+      "07:20:51 WARNING openstates: Found missing Witness Form link for bill HB 32",
+      "07:20:51 WARNING openstates: Found missing Witness Form link for bill HB 33"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
+  }
+}
